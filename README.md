@@ -1,16 +1,48 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**euphoriacore/euphoriacore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./banner.svg" width="100%" alt="EUPHORIACORE">
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Independent creator · Linux enthusiast · Game developer**
+
+I build things I want to use.
+
+</div>
+
+---
+
+### 01 / ABOUT
+
+Exploring the intersection of software, design and technology.
+
+- Linux customization
+- Independent game development
+- AI-assisted development
+- Experimental desktop applications
+- Minimalist interface design
+
+### 02 / ENVIRONMENT
+
+`Arch Linux` `Omarchy` `Hyprland` `Codex` `Git`
+
+### 03 / SELECTED WORK
+
+| Project | Description |
+| :--- | :--- |
+| [Omaland RU](https://github.com/euphoriacore/omaland-ru-presets) | Russian localization and visual presets |
+| [ONEWAY Publisher](https://github.com/euphoriacore/oneway-publisher) | GitHub publishing automation |
+| [Eclipse Widgets](https://github.com/euphoriacore/Eclipse-Widgets) | Customizable Windows desktop widgets |
+| [WebLab3D](https://github.com/euphoriacore/weblab3d) | Web experiment |
+
+---
+
+<div align="center">
+
+<sub>EUPHORIACORE © 2026</sub>
+
+<br>
+
+<sub>Always building something.</sub>
+
+</div>
