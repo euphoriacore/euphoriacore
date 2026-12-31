@@ -45,12 +45,20 @@ Always experimenting.
 
 `Arch Linux` `Omarchy` `Hyprland` `Codex` `Git`
 
+### 04 / BEYOND THE CODE
+
+<div align="center">
+
+<img src="./assets/chucky.svg" width="100%" alt="Chucky / Child's Play">
+
+</div>
+
 ---
 
 <div align="center">
 
 <sub>EUPHORIACORE © 2026</sub>
 
-<sub>NEVER STOP EXPLORING.</sub>
+<sub>FRIENDS TILL THE END.</sub>
 
 </div>
