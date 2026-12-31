@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290">
+<defs>
+  <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse">
+    <path d="M35 0H0V35" fill="none" stroke="#181818"/>
+  </pattern>
+</defs>
+<rect width="1000" height="290" rx="6" fill="#080808"/>
+<rect width="1000" height="290" fill="url(#grid)"/>
+<g fill="none" stroke="#444">
+  <circle cx="500" cy="145" r="115" stroke-dasharray="4 12">
+    <animateTransform attributeName="transform" type="rotate" from="0 500 145" to="360 500 145" dur="40s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="500" cy="145" r="95" stroke="#252525"/>
+  <path d="M20 50V20H50 M950 20H980V50 M20 240V270H50 M950 270H980V240"/>
+</g>
+<g font-family="monospace">
+  <text x="35" y="42" fill="#999" font-size="12">EC / SYSTEM ONLINE</text>
+  <circle cx="875" cy="38" r="4" fill="#ddd">
+    <animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <text x="965" y="42" text-anchor="end" fill="#999" font-size="12">ACTIVE</text>
+  <text x="500" y="150" text-anchor="middle" fill="#f2f2f2" font-size="58" font-weight="bold" letter-spacing="8">EUPHORIACORE</text>
+  <text x="500" y="190" text-anchor="middle" fill="#aaa" font-size="14" letter-spacing="6">CREATE / MODIFY / EXPLORE</text>
+  <text x="35" y="255" fill="#888" font-size="11">INDEPENDENT CREATOR</text>
+  <text x="965" y="255" text-anchor="end" fill="#888" font-size="11">EST. 2026</text>
+</g>
+</svg>

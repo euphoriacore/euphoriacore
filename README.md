@@ -1,39 +1,49 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="EUPHORIACORE">
+<img src="./assets/banner.svg" width="100%" alt="EUPHORIACORE">
 
-<br>
+**I build things I want to use.**
 
-**Independent creator · Linux enthusiast · Game developer**
-
-I build things I want to use.
+`LINUX` · `GAMES` · `EXPERIMENTAL SOFTWARE`
 
 </div>
 
 ---
 
-### 01 / ABOUT
+### 01 / PROFILE
 
-Exploring the intersection of software, design and technology.
+```text
+$ whoami
+Independent creator & AI-assisted developer.
 
-- Linux customization
-- Independent game development
-- AI-assisted development
-- Experimental desktop applications
-- Minimalist interface design
+$ environment
+Arch Linux / Omarchy / Hyprland
 
-### 02 / ENVIRONMENT
+$ interests
+Game development, desktop customization,
+minimal interfaces and experimental software.
+
+$ status
+Always experimenting.
+```
+
+### 02 / SELECTED WORK
+
+<div align="center">
+
+<a href="https://github.com/euphoriacore/omaland-ru-presets"><img src="./assets/project-01.svg" width="48%" alt="OMALAND RU - Linux customization"></a>
+<a href="https://github.com/euphoriacore/oneway-publisher"><img src="./assets/project-02.svg" width="48%" alt="PUBLISHER - GitHub automation"></a>
+
+<br>
+
+<a href="https://github.com/euphoriacore/Eclipse-Widgets"><img src="./assets/project-03.svg" width="48%" alt="ECLIPSE - Desktop widgets"></a>
+<a href="https://github.com/euphoriacore/weblab3d"><img src="./assets/project-04.svg" width="48%" alt="WEBLAB3D - Web experiment"></a>
+
+</div>
+
+### 03 / ENVIRONMENT
 
 `Arch Linux` `Omarchy` `Hyprland` `Codex` `Git`
-
-### 03 / SELECTED WORK
-
-| Project | Description |
-| :--- | :--- |
-| [Omaland RU](https://github.com/euphoriacore/omaland-ru-presets) | Russian localization and visual presets |
-| [ONEWAY Publisher](https://github.com/euphoriacore/oneway-publisher) | GitHub publishing automation |
-| [Eclipse Widgets](https://github.com/euphoriacore/Eclipse-Widgets) | Customizable Windows desktop widgets |
-| [WebLab3D](https://github.com/euphoriacore/weblab3d) | Web experiment |
 
 ---
 
@@ -41,8 +51,6 @@ Exploring the intersection of software, design and technology.
 
 <sub>EUPHORIACORE © 2026</sub>
 
-<br>
-
-<sub>Always building something.</sub>
+<sub>NEVER STOP EXPLORING.</sub>
 
 </div>

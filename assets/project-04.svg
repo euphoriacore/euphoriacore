@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="175" viewBox="0 0 460 175">
+<rect x="1" y="1" width="458" height="173" rx="6" fill="#080808" stroke="#383838"/>
+<path d="M20 48H440" stroke="#282828"/>
+<g font-family="monospace">
+<text x="22" y="32" fill="#888" font-size="11">EC / PROJECT</text>
+<text x="438" y="32" text-anchor="end" fill="#aaa" font-size="12">04</text>
+<text x="22" y="87" fill="#eee" font-size="25" font-weight="bold">WEBLAB3D</text>
+<text x="22" y="113" fill="#aaa" font-size="13">Web experiment</text>
+<text x="22" y="150" fill="#777" font-size="10">VIEW REPOSITORY</text>
+<path d="M421 151L435 137M424 137H435V148" stroke="#ddd" fill="none" stroke-width="2"/>
+</g>
+</svg>
