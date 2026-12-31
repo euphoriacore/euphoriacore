@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+ width="1000" height="420" viewBox="0 0 1000 420">
+
+<defs>
+  <pattern id="grid" width="32" height="32"
+    patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#131313"/>
+  </pattern>
+
+  <linearGradient id="scan">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".035"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+
+  <clipPath id="frame">
+    <rect x="1" y="1" width="998" height="418" rx="8"/>
+  </clipPath>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect width="1000" height="420" fill="#080808"/>
+  <rect width="1000" height="420" fill="url(#grid)"/>
+
+  <rect x="0" y="-80" width="1000" height="80" fill="url(#scan)">
+    <animate attributeName="y" from="-80" to="420"
+      dur="9s" repeatCount="indefinite"/>
+  </rect>
+</g>
+
+<rect x="1" y="1" width="998" height="418"
+ rx="8" fill="none" stroke="#303030"/>
+
+<g stroke="#303030" fill="none">
+  <path d="M24 55H976 M24 170H976
+           M24 275H976 M24 380H976"/>
+  <path d="M500 185V260 M500 290V365"/>
+</g>
+
+<g font-family="monospace">
+
+  <text x="30" y="34" fill="#999" font-size="12"
+    letter-spacing="2">EC / PERSONAL DATABASE</text>
+
+  <circle cx="887" cy="30" r="4" fill="#eee">
+    <animate attributeName="opacity"
+      values="1;.25;1" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="904" y="34" fill="#bbb" font-size="12">ONLINE</text>
+
+  <g fill="none">
+    <circle cx="83" cy="112" r="40" stroke="#444"
+      stroke-dasharray="6 9">
+      <animateTransform attributeName="transform"
+        type="rotate" from="0 83 112" to="360 83 112"
+        dur="25s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="83" cy="112" r="32" stroke="#242424"/>
+  </g>
+
+  <text x="83" y="121" text-anchor="middle"
+    fill="#eee" font-size="25" font-weight="bold">EC</text>
+
+  <text x="145" y="100" fill="#f2f2f2"
+    font-size="36" font-weight="bold"
+    letter-spacing="5">EUPHORIA</text>
+
+  <text x="147" y="126" fill="#aaa"
+    font-size="14" letter-spacing="2">INDEPENDENT CREATOR</text>
+
+  <text x="147" y="148" fill="#777"
+    font-size="12">AI-assisted developer / Chucky enthusiast</text>
+
+  <text x="30" y="200" fill="#888" font-size="12">
+    01 / ENVIRONMENT
+  </text>
+  <text x="30" y="229" fill="#eee"
+    font-size="23" font-weight="bold">Arch Linux</text>
+  <text x="30" y="252" fill="#999"
+    font-size="14">Omarchy / Hyprland</text>
+
+  <text x="530" y="200" fill="#888" font-size="12">
+    02 / FOCUS
+  </text>
+  <text x="530" y="229" fill="#eee"
+    font-size="23" font-weight="bold">Experimental software</text>
+  <text x="530" y="252" fill="#999"
+    font-size="14">Game development / UI</text>
+
+  <text x="30" y="305" fill="#888" font-size="12">
+    03 / INTERESTS
+  </text>
+  <text x="30" y="334" fill="#eee"
+    font-size="23" font-weight="bold">Reverse engineering</text>
+  <text x="30" y="357" fill="#999"
+    font-size="14">Linux / Neural networks</text>
+
+  <text x="530" y="305" fill="#888" font-size="12">
+    04 / WORKFLOW
+  </text>
+  <text x="530" y="334" fill="#eee"
+    font-size="23" font-weight="bold">AI-assisted development</text>
+  <text x="530" y="357" fill="#999"
+    font-size="14">Codex / Git</text>
+
+  <text x="30" y="405" fill="#888" font-size="11"
+    letter-spacing="1">STATUS / ALWAYS EXPERIMENTING</text>
+
+  <text x="970" y="405" text-anchor="end"
+    fill="#888" font-size="11">EC_001</text>
+
+</g>
+</svg>

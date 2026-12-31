@@ -12,20 +12,11 @@
 
 ### 01 / PROFILE
 
-```text
-$ whoami
-Independent creator & AI-assisted developer.
+<div align="center">
 
-$ environment
-Arch Linux / Omarchy / Hyprland
+<img src="./assets/profile.svg" width="100%" alt="EUPHORIACORE Personal Database">
 
-$ interests
-Game development, desktop customization,
-minimal interfaces and experimental software.
-
-$ status
-Always experimenting.
-```
+</div>
 
 ### 02 / SELECTED WORK
 
