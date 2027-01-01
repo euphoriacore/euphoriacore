@@ -1,0 +1,488 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="1000" height="310" viewBox="0 0 1000 310">
+<defs>
+  <radialGradient id="vinyl">
+    <stop offset="0" stop-color="#292929"/>
+    <stop offset=".5" stop-color="#171717"/>
+    <stop offset="1" stop-color="#101010"/>
+  </radialGradient>
+  <linearGradient id="steel">
+    <stop offset="0" stop-color="#555"/>
+    <stop offset=".5" stop-color="#bbb"/>
+    <stop offset="1" stop-color="#666"/>
+  </linearGradient>
+  <clipPath id="label">
+    <circle cx="160" cy="155" r="46"/>
+  </clipPath>
+</defs>
+
+<rect width="1000" height="310" rx="8" fill="#080808"/>
+<rect x="1" y="1" width="998" height="308" rx="8"
+fill="none" stroke="#252525"/>
+
+<circle cx="160" cy="155" r="123"
+fill="url(#vinyl)" stroke="#333"/>
+<circle cx="160" cy="155" r="49" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="51" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="53" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="55" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="57" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="59" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="61" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="63" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="65" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="67" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="69" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="71" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="73" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="75" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="77" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="79" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="81" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="83" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="85" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="87" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="89" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="91" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="93" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="95" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="97" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="99" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="101" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="103" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="105" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="107" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="109" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="111" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="113" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="115" fill="none" stroke="#303030" stroke-width=".6"/><circle cx="160" cy="155" r="117" fill="none" stroke="#303030" stroke-width=".6"/>
+
+<g>
+  <path d="M75 68 L110 108 M212 203 L245 242"
+    stroke="#fff" stroke-width="14" opacity=".025"/>
+  <image href="data:image/png;base64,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"
+    x="114" y="109" width="92" height="92"
+    clip-path="url(#label)"/>
+  <circle cx="160" cy="155" r="46"
+    fill="none" stroke="#444"/>
+  <circle cx="160" cy="155" r="4" fill="#080808"/>
+  <animateTransform attributeName="transform"
+    type="rotate" from="0 160 155" to="360 160 155"
+    dur="6s" repeatCount="indefinite"/>
+</g>
+
+<circle cx="291" cy="48" r="13"
+fill="#222" stroke="#666"/>
+<circle cx="291" cy="48" r="6" fill="#888"/>
+<path d="M291 48 L270 165 L246 199"
+stroke="url(#steel)" stroke-width="5"
+stroke-linecap="round" fill="none"/>
+<path d="M248 196 L239 208"
+stroke="#aaa" stroke-width="9"
+stroke-linecap="round"/>
+
+<g font-family="monospace">
+  <text x="350" y="65" fill="#666" font-size="12"
+    letter-spacing="3">PERSONAL FREQUENCIES / 001</text>
+
+  <text x="346" y="125" fill="#eee" font-size="43"
+    font-weight="bold">Different Thoughts</text>
+
+  <text x="350" y="159" fill="#999"
+    font-size="20">Rory in early 20s</text>
+
+  
+    <rect x="350" y="190" width="3" height="4.0" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="4.0;34.0;4.0"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="358" y="190" width="3" height="16.2738363449361" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="16.2738363449361;21.7261636550639;16.2738363449361"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="366" y="190" width="3" height="24.816152289948015" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="24.816152289948015;13.183847710051985;24.816152289948015"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="374" y="190" width="3" height="27.32326551843676" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="27.32326551843676;10.67673448156324;27.32326551843676"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="382" y="190" width="3" height="23.78205049750005" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="23.78205049750005;14.217949502499948;23.78205049750005"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="390" y="190" width="3" height="16.427039121839556" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="16.427039121839556;21.572960878160444;16.427039121839556"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="398" y="190" width="3" height="8.811318098958541" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="8.811318098958541;29.18868190104146;8.811318098958541"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="406" y="190" width="3" height="4.362714755023844" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="4.362714755023844;33.637285244976155;4.362714755023844"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="414" y="190" width="3" height="5.000996220594563" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="5.000996220594563;32.999003779405434;5.000996220594563"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="422" y="190" width="3" height="10.36699363440303" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="10.36699363440303;27.63300636559697;10.36699363440303"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="430" y="190" width="3" height="17.970598431360802" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="17.970598431360802;20.029401568639198;17.970598431360802"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="438" y="190" width="3" height="24.198518840354495" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="24.198518840354495;13.801481159645505;24.198518840354495"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="446" y="190" width="3" height="25.780147640725836" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="25.780147640725836;12.219852359274164;25.780147640725836"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="454" y="190" width="3" height="21.127137698178288" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="21.127137698178288;16.872862301821712;21.127137698178288"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="462" y="190" width="3" height="11.012020910083379" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="11.012020910083379;26.98797908991662;11.012020910083379"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="470" y="190" width="3" height="9.686319032592355" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="9.686319032592355;28.313680967407645;9.686319032592355"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="478" y="190" width="3" height="21.07166941439606" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="21.07166941439606;16.92833058560394;21.07166941439606"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="486" y="190" width="3" height="27.723624447064473" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="27.723624447064473;10.276375552935527;27.723624447064473"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="494" y="190" width="3" height="28.003755121153787" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="28.003755121153787;9.996244878846213;28.003755121153787"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="502" y="190" width="3" height="22.657981549923374" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="22.657981549923374;15.342018450076626;22.657981549923374"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="510" y="190" width="3" height="14.477985178625396" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="14.477985178625396;23.522014821374604;14.477985178625396"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="518" y="190" width="3" height="7.158371833797499" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="7.158371833797499;30.8416281662025;7.158371833797499"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="526" y="190" width="3" height="4.1943017762177" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="4.1943017762177;33.8056982237823;4.1943017762177"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="534" y="190" width="3" height="5.693396487256419" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="5.693396487256419;32.30660351274358;5.693396487256419"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="542" y="190" width="3" height="11.758246615987439" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="11.758246615987439;26.24175338401256;11.758246615987439"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="550" y="190" width="3" height="19.038512684528044" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="19.038512684528044;18.961487315471956;19.038512684528044"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="558" y="190" width="3" height="23.878743277697353" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="23.878743277697353;14.121256722302647;23.878743277697353"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="566" y="190" width="3" height="23.420757085813683" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="23.420757085813683;14.579242914186317;23.420757085813683"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="574" y="190" width="3" height="16.78601214558769" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="16.78601214558769;21.21398785441231;16.78601214558769"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="582" y="190" width="3" height="5.476883754112411" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="5.476883754112411;32.52311624588759;5.476883754112411"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="590" y="190" width="3" height="15.165278904874949" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="15.165278904874949;22.83472109512505;15.165278904874949"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="598" y="190" width="3" height="25.232497168769658" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="25.232497168769658;12.767502831230342;25.232497168769658"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="606" y="190" width="3" height="29.749646306758788" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="29.749646306758788;8.250353693241212;29.749646306758788"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="614" y="190" width="3" height="27.807392615953212" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="27.807392615953212;10.192607384046788;27.807392615953212"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="622" y="190" width="3" height="20.88046085069848" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="20.88046085069848;17.11953914930152;20.88046085069848"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="630" y="190" width="3" height="12.206774666808341" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="12.206774666808341;25.793225333191657;12.206774666808341"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="638" y="190" width="3" height="5.476073304199661" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="5.476073304199661;32.52392669580034;5.476073304199661"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="646" y="190" width="3" height="4.649286532913091" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="4.649286532913091;33.35071346708691;4.649286532913091"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="654" y="190" width="3" height="6.4075265831140165" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="6.4075265831140165;31.592473416885984;6.4075265831140165"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="662" y="190" width="3" height="12.921533574645702" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="12.921533574645702;25.0784664253543;12.921533574645702"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="670" y="190" width="3" height="19.576894544910907" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="19.576894544910907;18.423105455089093;19.576894544910907"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="678" y="190" width="3" height="22.821121763194032" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="22.821121763194032;15.178878236805968;22.821121763194032"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="686" y="190" width="3" height="20.322234008428996" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="20.322234008428996;17.677765991571004;20.322234008428996"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="694" y="190" width="3" height="11.947157745187138" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="11.947157745187138;26.052842254812862;11.947157745187138"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="702" y="190" width="3" height="8.130238733199134" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="8.130238733199134;29.869761266800865;8.130238733199134"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="710" y="190" width="3" height="20.237139736566686" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="20.237139736566686;17.762860263433314;20.237139736566686"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="718" y="190" width="3" height="28.60722243366317" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="28.60722243366317;9.392777566336829;28.60722243366317"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="726" y="190" width="3" height="30.827285003702922" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="30.827285003702922;7.172714996297078;30.827285003702922"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="734" y="190" width="3" height="26.752228246064515" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="26.752228246064515;11.247771753935485;26.752228246064515"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="742" y="190" width="3" height="18.52668062064788" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="18.52668062064788;19.47331937935212;18.52668062064788"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="750" y="190" width="3" height="9.70643070899676" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="9.70643070899676;28.29356929100324;9.70643070899676"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="758" y="190" width="3" height="4.16966241872012" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="4.16966241872012;33.83033758127988;4.16966241872012"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="766" y="190" width="3" height="4.98863135335061" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="4.98863135335061;33.01136864664939;4.98863135335061"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="774" y="190" width="3" height="7.107201200409582" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="7.107201200409582;30.892798799590416;7.107201200409582"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="782" y="190" width="3" height="13.799714261492147" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="13.799714261492147;24.20028573850785;13.799714261492147"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="790" y="190" width="3" height="19.550636482626338" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="19.550636482626338;18.449363517373662;19.550636482626338"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="798" y="190" width="3" height="21.051628657540824" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="21.051628657540824;16.948371342459176;21.051628657540824"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="806" y="190" width="3" height="16.589988193036497" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="16.589988193036497;21.410011806963503;16.589988193036497"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="814" y="190" width="3" height="6.7843754467695465" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="6.7843754467695465;31.215624553230455;6.7843754467695465"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="822" y="190" width="3" height="13.604714089238259" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="13.604714089238259;24.395285910761743;13.604714089238259"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="830" y="190" width="3" height="24.71711817148912" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="24.71711817148912;13.282881828510881;24.71711817148912"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="838" y="190" width="3" height="31.076057740411247" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="31.076057740411247;6.9239422595887525;31.076057740411247"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="846" y="190" width="3" height="30.924792542655762" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="30.924792542655762;7.075207457344238;30.924792542655762"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="854" y="190" width="3" height="24.887532032418147" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="24.887532032418147;13.112467967581853;24.887532032418147"
+        dur="0.8s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="862" y="190" width="3" height="15.693595761982714" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="15.693595761982714;22.306404238017286;15.693595761982714"
+        dur="0.99s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="870" y="190" width="3" height="7.075877106006875" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="7.075877106006875;30.924122893993125;7.075877106006875"
+        dur="1.1800000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="878" y="190" width="3" height="5.717509698946751" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="5.717509698946751;32.28249030105325;5.717509698946751"
+        dur="1.37s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="886" y="190" width="3" height="5.206279639455009" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="5.206279639455009;32.79372036054499;5.206279639455009"
+        dur="1.56s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="894" y="190" width="3" height="7.754132565376156" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="7.754132565376156;30.245867434623843;7.754132565376156"
+        dur="1.75s"
+        repeatCount="indefinite"/>
+    </rect>
+    <rect x="902" y="190" width="3" height="14.344679815158054" rx="1.5" fill="#777">
+      <animate attributeName="height"
+        values="14.344679815158054;23.655320184841948;14.344679815158054"
+        dur="1.9400000000000002s"
+        repeatCount="indefinite"/>
+    </rect>
+
+  <text x="350" y="260" fill="#777"
+    font-size="12" letter-spacing="2">03:44</text>
+  <text x="940" y="260" text-anchor="end"
+    fill="#555" font-size="12">33 RPM</text>
+</g>
+</svg>

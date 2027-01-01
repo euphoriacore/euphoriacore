@@ -44,6 +44,15 @@
 
 </div>
 
+### 05 / PERSONAL FREQUENCIES
+
+<div align="center">
+
+<img src="./assets/music.svg" width="100%" alt="Different Thoughts / Rory in early 20s">
+
+</div>
+
+
 ---
 
 <div align="center">
